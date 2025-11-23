@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 25% 98%;
+  --foreground: 222 24% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 24% 18%;
+  --muted: 200 18% 94%;
+  --muted-foreground: 215 15% 40%;
+  --border: 210 17% 88%;
+  --input: 210 17% 90%;
+  --ring: 210 20% 60%;
+  --primary: 202 83% 43%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 16% 94%;
+  --secondary-foreground: 222 24% 18%;
+  --accent: 180 71% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 70% 47%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+[data-theme="dark"] {
+  --background: 222 24% 12%;
+  --foreground: 210 30% 96%;
+  --card: 224 25% 16%;
+  --card-foreground: 210 30% 96%;
+  --muted: 220 14% 18%;
+  --muted-foreground: 220 10% 70%;
+  --border: 220 13% 20%;
+  --input: 220 13% 22%;
+  --ring: 202 83% 43%;
+  --primary: 202 83% 48%;
+  --primary-foreground: 220 30% 98%;
+  --secondary: 220 16% 20%;
+  --secondary-foreground: 210 30% 96%;
+  --accent: 170 65% 45%;
+  --accent-foreground: 220 30% 96%;
+  --destructive: 0 70% 60%;
+  --destructive-foreground: 222 24% 12%;
+}
+
+* {
+  min-width: 0;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(circle at top, hsl(var(--accent) / 0.15), transparent 45%);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.2);
+}
